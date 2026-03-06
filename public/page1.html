@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Page 1</title>
+</head>
+<body>
+    <h1>Page 1</h1>
+
+  <div>
+    <h3>Visit Pages:</h3>
+    <h2 id="PageCount"></h2><br>
+  </div>
+
+  <a href="index.html">Home</a>
+  <a href="page2.html">Page 2</a>
+  
+  <script>
+    function loadPagehits(pageID) {
+        fetch(`/hits/${pageID}`)
+            .then(res => res.json())
+            .then(data => {
+                document.getElementById("PageCount").textContent = data.hits;
+            })
+            .catch(err => console.error("Error on loading counting pages:", err));
+    }
+    loadPagehits('page1');
+  </script>
+
+</body>
+</html>

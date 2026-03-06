@@ -1,0 +1,34 @@
+body {
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        background-color: rgb(4, 91, 59);
+    }
+
+    h1{
+        display: block;
+        justify-self: center;
+        color: chartreuse;
+    }
+
+
+    h3 {
+        font-size: 20pt;
+        color: rgb(105, 172, 143);
+        margin-left: 1em;
+    }
+
+    h2{
+        font-size: 30pt;
+        margin-left: 1.8em;
+        color: aquamarine;
+    }
+
+    a {
+        color: azure;
+        padding: 20px;
+        text-decoration: none;
+        
+    }
+
+    a:hover {
+        color: rgb(113, 135, 130);
+    }
